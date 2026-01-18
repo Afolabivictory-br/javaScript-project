@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: rgb(199, 199, 199);
+}
+
+.form-container {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-control {
+  margin-bottom: 5px;
+}
+
+.form-control label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form-control input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid rgb(114, 114, 114);
+  border-radius: 4px;
+}
+
+.form-control small {
+  color: red;
+  visibility: hidden;
+}
+
+.form-control.error input {
+  border-color: red;
+}
+
+.form-control.success input {
+  border-color: green;
+}
+
+.form-control.error small {
+  visibility: visible;
+}
+
+.show-password {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: rgb(50, 173, 221);
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}

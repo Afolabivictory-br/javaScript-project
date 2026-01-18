@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.section-center {
+  width: 100%;
+  max-width: 800px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+h3 {
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.lorem-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+label {
+  font-size: 15px;
+}
+
+input {
+  width: 50px;
+  padding: 5px;
+}
+
+.btn {
+  background: #49a6e9;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.lorem-text p {
+  margin-bottom: 10px;
+  text-align: left;
+}

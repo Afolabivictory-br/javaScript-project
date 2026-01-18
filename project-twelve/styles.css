@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.section-center {
+  min-height: 100vh;
+  display: flex;
+  gap: 20px;
+  place-items: center;
+  width: 100%;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+.gift-img img {
+  width: 100%;
+  display: block;
+}
+
+.gift-info h3 {
+  text-transform: uppercase;
+  color: rgb(1, 1, 63);
+}
+
+.giveaway {
+  margin: 10px 0;
+  color: rgb(0, 132, 255);
+}
+
+.deadline {
+  display: flex;
+  gap: 10px;
+}
+
+.deadline-format {
+  background: rgb(1, 1, 63);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  width: 80px;
+}
+
+.deadline-format h4 {
+  font-size: 20px;
+}

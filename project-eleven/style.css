@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-center {
+  width: 100%;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.about-center {
+  display: flex;
+  gap: 20px;
+}
+
+.about-img img {
+  width: 600px;
+  height: 300px;
+  display: block;
+  border-radius: 5px;
+}
+
+.about {
+  background: white;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+.btn-container {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  background: rgb(187, 187, 238);
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+.tab-btn.active {
+  background: white;
+}
+
+.content {
+  display: none;
+}
+
+.content.active {
+  display: block;
+}
